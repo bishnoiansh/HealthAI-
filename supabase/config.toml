@@ -1,0 +1,4 @@
+project_id = "pkpciwhrtygncbqlaxdx"
+
+[functions.health-ai]
+verify_jwt = false
